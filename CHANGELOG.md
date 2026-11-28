@@ -1,7 +1,20 @@
 # Changelog - Serpentine's Custom Heads
 
-**TL/DR:** 1.2.0 adds a sixteenth head, Ursula; the 15 heads of 1.1.0 are unchanged. 1.1.0 added Wendy, with her own
-normal map. 1.0.0 was the first public release: 14 female heads in one `.pak` file.
+**TL/DR:** 1.3.0 adds two heads, Emily 1 and Emily 2; the 16 heads of 1.2.0 are unchanged. 1.2.0 added Ursula. 1.1.0 added
+Wendy, with her own normal map. 1.0.0 was the first public release: 14 female heads in one `.pak` file.
+
+## 1.3.0 - 2026-11-27
+
+Same file name and same mod as 1.0.0, 1.1.0 and 1.2.0 (`SerpentinesCustomHeads.pak`), module version 1.3.0.0. It replaces
+1.0.0, 1.1.0 and 1.2.0.
+
+- Added **Emily 1** and **Emily 2**, the seventeenth and eighteenth heads (female Human, Elf, Drow and Half-Elf; Half-Drow uses
+  the Half-Elf entries; standard body).
+  Emily 1 and Emily 2 are two versions of one face; they differ slightly in size and around the eyes.
+  Both use the game's normal map, like every head except Wendy.
+- Now 18 heads, 72 head-list entries and 54 thumbnails. The thumbnails of Emily 1 and Emily 2 are tinted with two different Human
+  skin colours of the game, neither of which another head in the mod uses.
+- The 16 heads of 1.2.0 and their head-list entries are unchanged.
 
 ## 1.2.0 - 2026-11-07
 
