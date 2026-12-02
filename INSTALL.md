@@ -7,8 +7,8 @@ second, delete the file last.
 
 ## What you need
 
-1. **Baldur's Gate 3 on PC.** Tested on Baldur's Gate 3 version 4.1.1.7631656.
-2. **BG3 Mod Manager (BG3MM)** - the way the author installs and tested the mod.
+1. **Baldur's Gate 3 on PC.**
+2. **BG3 Mod Manager (BG3MM)** - to switch the mod on.
 3. Nothing else. The file contains no scripts and lists no required mod.
 
 ## The file

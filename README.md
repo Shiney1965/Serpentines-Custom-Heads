@@ -61,9 +61,9 @@ thumbnail only: the head's skin colour in the game is not changed.
 
 ## Requirements
 
-- **Baldur's Gate 3 on PC.** Tested on Baldur's Gate 3 version 4.1.1.7631656.
+- **Baldur's Gate 3 on PC.**
 - **No Script Extender.** The file contains no scripts and lists no required mod.
-- **BG3 Mod Manager** is the way the author installs and tested the mod (see `INSTALL.md`).
+- **BG3 Mod Manager** to switch the mod on (see `INSTALL.md`).
 
 ## Install
 
